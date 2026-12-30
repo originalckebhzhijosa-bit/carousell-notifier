@@ -1,0 +1,10 @@
+{
+  "keywords": ["gucci", "dolce gabbana", "dolce & gabbana"],
+  "min_price": 500,
+  "max_price": 50000,
+  "include_words": [],
+  "exclude_words": ["replica", "class a", "inspired", "oem", "looking for", "lf", "paperbag", "box only"],
+  "conditions": [],
+  "telegram_enabled": true,
+  "email_enabled": false
+}
